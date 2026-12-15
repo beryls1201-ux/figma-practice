@@ -33,7 +33,7 @@
 
 - **문제**: [문은 대메뉴 7개인데 영문은 4개(Visitor Info, Exhibitions, News/PR, Art Museums)뿐이었음. Education, Cultural Programs, Library & Collection과 Group Tour Reservation, Membership Info, Online Exhibition, Newsletter, FAQ, Survey가 영문에 없어, 외국인 이용자가 미술관정보를 찾지 못해 불편을 겪고 있었음]
 - **원인**: [국·영문 메뉴가 같은 구조 기준 없이 따로 구성된 것으로 보임]
-- **해결**: [영문 GNB를 7개 대메뉴와 하위 메뉴로 복원하고, 국문에 없던 단체 관람 예약 하위 메뉴도 함께 신설해 국·영문 구조를 맞춤]
+- **해결**: [영문 GNB를 7개 대메뉴와 하위 메뉴로 복원하고, 국문에만 있던 단체 관람 예약 하위 메뉴도 함께 신설해 국·영문 구조를 맞춤]
 
 ### 이슈 2: [모바일 전체 메뉴에 닫기 버튼이 없음]
 
